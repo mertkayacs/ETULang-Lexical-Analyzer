@@ -35,6 +35,10 @@
 
 ETULang Lexical Analyzer is a hand-written lexer for ETULang, a small teaching language from a Programming Languages homework. It reads a program from a file with the .ETU extension and writes one line per token to an output file. Reserved words, identifiers, integer literals, operators and punctuation each get their own token name. The whole analyzer is a single Java file of about 450 lines.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/ETULang-Lexical-Analyzer/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/ETULang-Lexical-Analyzer" alt="Avatars of the people who contributed to ETULang Lexical Analyzer"></a>
+</p>
+
 ---
 
 ## Why ETULang Lexical Analyzer
